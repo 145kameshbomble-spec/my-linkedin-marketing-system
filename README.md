@@ -19,6 +19,21 @@
 
 > **On another platform too?** The same team ships matching marketing skill bundles for [X (Twitter)](https://github.com/sergebulaev/x-skills) · [Instagram](https://github.com/sergebulaev/instagram-skills) · [YouTube](https://github.com/sergebulaev/youtube-skills) · [TikTok](https://github.com/sergebulaev/tiktok-skills) · [Threads](https://github.com/sergebulaev/threads-skills) · [Facebook](https://github.com/sergebulaev/facebook-skills). Same voice engine, same approve-before-publish flow.
 
+## Install this copy
+
+This repository is a redistribution of [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) by Sergey Bulaev, used under the [MIT license](LICENSE). To install from this repository:
+
+**Claude in the browser or Claude Desktop:** open **Plugins** in the sidebar, choose **Add** → **Add marketplace**, enter `145kameshbomble-spec/my-linkedin-marketing-system`, then open the `linkedin-skills` plugin and select **Add**.
+
+**Claude Code (Windows, macOS, Linux):**
+
+```
+/plugin marketplace add 145kameshbomble-spec/my-linkedin-marketing-system
+/plugin install linkedin-skills@my-linkedin-marketing-system
+```
+
+**Windows:** no symlinks, Developer Mode or admin rights are needed. This copy leaves out the original's `.claude/skills/` symlink mirror, which checks out as broken text files on Windows. The plugin loads all 12 skills from `skills/`. To run a local clone without installing it, use `claude --plugin-dir .` from the repository folder. Instructions below that mention the mirror apply to the original repository.
+
 ## Install
 
 Pick whichever way you use Claude Code or Codex:
